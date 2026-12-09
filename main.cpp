@@ -1,6 +1,8 @@
 #include <iostream>
 
 int main() {
-    std::cout << "Hello, Programming Seminar 1 !\n";
+    int a;
+    std::cin >> a;
+    std::cout << 10/a;
     return 0;
 }
